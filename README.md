@@ -1,7 +1,1 @@
-<div align="center">
-  <a href="https://committed.top/dev/pdlpad">
-    <img src="https://committed.top/dev/pdlpad/card.png"
-         width="650"
-         alt="GitHub Rankings in Uzbekistan"/>
-  </a>
-</div>
+[![committed](https://img.shields.io/badge/committed-%2341%20in%20Uzbekistan-10b981?style=flat-square)](https://committed.top/dev/pdlpad)
