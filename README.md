@@ -1,12 +1,65 @@
-<div align="center"><p>
-  <a href="https://committed.top/dev/pdlpad" title="Committed · Uzbekistan"><img alt="Committed · UZ #41" height="20" src="https://img.shields.io/badge/Committed-UZ%20%2341-16825d?style=flat&amp;labelColor=30363d"></a>&ensp;
-  <a href="https://user-badge.committers.top/uzbekistan_private/pdlpad" title="Committers.top · All contributions in Uzbekistan"><img alt="Committers.top · All contributions in Uzbekistan" height="20" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Fuzbekistan_private%2Fpdlpad.svg&amp;query=substring-before%28substring-after%28%2F%2A%2F%40aria-label%2C%27%23%27%29%2C%27%20%27%29&amp;label=Committers.top&amp;prefix=UZ%20%23&amp;style=flat&amp;labelColor=30363d&amp;color=16825d"></a>&ensp;
-  <a href="https://streak-stats.demolab.com/?user=pdlpad" title="Longest contribution streak"><img alt="Longest contribution streak" height="20" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstreak-stats.demolab.com%2F%3Fuser%3Dpdlpad%26type%3Djson%26timezone%3DAsia%2FTashkent&amp;query=%24.longestStreak.length&amp;label=Best%20streak&amp;suffix=%20days&amp;style=flat&amp;labelColor=30363d&amp;color=16825d"></a>
-</p><p>
-  <a href="https://gitshine.com/stats/pdlpad"><img alt="pdlpad's GitHub contributions over the past year" width="100%" src="https://gitshine.com/card/pdlpad?layout=snake"></a>
-</p><details>
-  <summary><strong>Achievements</strong></summary>
-  <p>
-    <a href="https://gitshine.com/stats/pdlpad#badges"><img alt="pdlpad's GitShine badges" width="100%" src="https://gitshine.com/badges/pdlpad"></a>
-  </p>
-</details></div>
+<p align="center">
+  <img width="100%" src="./assets/tashkent.png" alt="Alitus Black (@pdlpad) · Tashkent, Uzbekistan">
+</p>
+
+**Salom!** I’m Alitus. I map Uzbekistan’s neighborhoods and build games in Rust. Lately I’ve been testing how many AI agents I can run on a single GPU.
+
+<p align="center">
+  <a href="https://gitshine.com/stats/pdlpad" title="Each bar and each cluster of leaves represents one week of activity"><img width="100%" src="./assets/bonsai.svg" alt="My GitHub contributions, active days and best streak. The maple grows a cluster of leaves for every week."></a>
+</p>
+
+### Selected projects
+
+<p>
+  <a href="https://github.com/pdlpad/SOATO"><img align="left" width="46" height="46" src="./assets/map.svg" alt=""></a>
+  <strong><a href="https://github.com/pdlpad/SOATO">SOATO</a></strong> &nbsp;·&nbsp; <a href="https://pdlpad.github.io/SOATO/">Explore the map ↗</a><br>
+  Find any of 9,471 mahallas in Uzbekistan by name and see its location on the map.
+</p>
+
+<p>
+  <a href="https://github.com/pdlpad/Davrlar"><img align="left" width="46" height="46" src="./assets/castle.svg" alt=""></a>
+  <strong><a href="https://github.com/pdlpad/Davrlar">Davrlar</a></strong> &nbsp;·&nbsp; <code>Rust</code> <code>JavaScript</code><br>
+  A pixel strategy game spanning 25 eras, with replays and a mode for watching bots play.
+</p>
+
+<p>
+  <a href="https://github.com/pdlpad/shaxmat"><img align="left" width="46" height="46" src="./assets/knight.svg" alt=""></a>
+  <strong><a href="https://github.com/pdlpad/shaxmat">shaxmat</a></strong> &nbsp;·&nbsp; <a href="https://github.com/pdlpad/shaxmat/releases/latest">Windows release ↗</a><br>
+  A Rust chess engine with adjustable strength and a game UI in three languages.
+</p>
+
+<p>
+  <a href="https://github.com/pdlpad/Opendatauz"><img align="left" width="46" height="46" src="./assets/data.svg" alt=""></a>
+  <strong><a href="https://github.com/pdlpad/Opendatauz">Opendatauz</a></strong> &nbsp;·&nbsp; <code>Python</code> &nbsp;·&nbsp; In development<br>
+  An early prototype for linking Uzbekistan’s official statistics to SOATO territory codes.
+</p>
+
+### Tools I use
+
+<p align="left">
+  <img src="./assets/rust.svg" width="80" alt="Rust">
+  <img src="./assets/python.svg" width="80" alt="Python">
+  <img src="./assets/typescript.svg" width="80" alt="TypeScript">
+  <img src="./assets/react.svg" width="80" alt="React">
+  <img src="./assets/fastapi.svg" width="80" alt="FastAPI">
+  <img src="./assets/postgres.svg" width="80" alt="PostgreSQL">
+  <img src="./assets/docker.svg" width="80" alt="Docker">
+  <img src="./assets/godot.svg" width="80" alt="Godot">
+</p>
+
+### Contribution Matrix
+
+<p align="center">
+  <a href="https://github.com/pdlpad?tab=repositories&amp;type=source" title="One column per week. Brighter bars mean more contributions."><img width="100%" src="./assets/matrix.svg" alt="Digital rain across my GitHub calendar. Each column represents a week. The fixed bars show daily activity. Languages are counted by original public projects."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/pdlpad?tab=repositories">All repositories</a> &nbsp;·&nbsp;
+  <a href="https://committed.top/dev/pdlpad">Committed</a> &nbsp;·&nbsp;
+  <a href="https://committers.top/uzbekistan_private">Uzbekistan ranking</a> &nbsp;·&nbsp;
+  <a href="https://gitshine.com/stats/pdlpad#badges">Achievements</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pdlpad&amp;label=Profile%20views&amp;color=267eba&amp;style=flat" alt="Profile views">
+</p>
