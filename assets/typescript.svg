@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
 <title>TypeScript</title>
-<rect width="96" height="96" rx="11" fill="#0c141e"/>
-<g transform="translate(16 1) scale(1)"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><rect x="10" y="11" width="44" height="44" rx="5" fill="#61bdfa"/><text x="14" y="48" font-family="Arial,sans-serif" font-size="27" font-weight="900" fill="#0c141e">TS</text></g></g>
-<text x="48" y="80" fill="#e5f2ff" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle">TypeScript</text></svg>
+<rect width="96" height="96" rx="11" fill="#051812"/>
+<g transform="translate(16 1) scale(1)"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><rect x="10" y="11" width="44" height="44" rx="5" fill="#4ccf8e"/><text x="14" y="48" font-family="Arial,sans-serif" font-size="27" font-weight="900" fill="#051812">TS</text></g></g>
+<text x="48" y="80" fill="#e0f6ec" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle">TypeScript</text></svg>

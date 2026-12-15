@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
 <title>Map</title>
-<rect width="64" height="64" rx="11" fill="#0c141e"/>
-<g><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><path stroke="#e5f2ff" d="M20 29 14 32 9 52l15-5 15 5 16-5-5-19-6 2M25 38l-1 9m14-8 1 13"/>
-<path fill="#61bdfa" d="M32 8a11.5 11.5 0 0 0-11.5 11.5Q20.5 27 32 39q11.5-12 11.5-19.5A11.5 11.5 0 0 0 32 8Z"/><circle fill="#0c141e" cx="32" cy="19.5" r="4.5"/></g></g>
+<rect width="64" height="64" rx="11" fill="#051812"/>
+<g><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><path stroke="#e0f6ec" d="M20 29 14 32 9 52l15-5 15 5 16-5-5-19-6 2M25 38l-1 9m14-8 1 13"/>
+<path fill="#4ccf8e" d="M32 8a11.5 11.5 0 0 0-11.5 11.5Q20.5 27 32 39q11.5-12 11.5-19.5A11.5 11.5 0 0 0 32 8Z"/><circle fill="#051812" cx="32" cy="19.5" r="4.5"/></g></g>
 </svg>

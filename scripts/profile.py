@@ -19,7 +19,7 @@ import xml.etree.ElementTree as ET
 
 LOGIN = 'pdlpad'
 OUT = Path(__file__).resolve().parent.parent / 'assets'
-INK, PAPER, ACCENT, MUTED = '#0c141e', '#e5f2ff', '#61bdfa', '#aac1d7'
+INK, PAPER, ACCENT, MUTED = '#051812', '#e0f6ec', '#4ccf8e', '#a2c8b6'
 MONO = 'ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace'
 SANS = 'Arial, Helvetica, sans-serif'
 
@@ -175,15 +175,15 @@ def bonsai(weekly):
                 block(round(x+(u-x)*k)-s//2,round(y+(v-y)*k)-s//2,s,s,color,layer)
 
     for _ in range(54):
-        dot(rng.randrange(5,131),rng.randrange(3,57),rng.choice(['#384e68','#487b9a','#35465b']))
+        dot(rng.randrange(5,131),rng.randrange(3,57),rng.choice(['#235748','#47845d','#254e42']))
     # A low sun and two banks of stylised clouds.
     for y in range(10,57):
         r = round(math.sqrt(max(0, 23**2-(y-33)**2)))
-        block(85-r,y,2*r+1,1,('#2a6093' if y<37 else '#204770') if y%9!=0 or y<44 else INK)
+        block(85-r,y,2*r+1,1,('#006e52' if y<37 else '#00523f') if y%9!=0 or y<44 else INK)
     for x,y,w in [(90,25,31),(95,26,18),(103,23,14),(12,19,26),(19,18,14),(5,21,16),
                   (76,45,46),(80,43,32),(30,30,27),(108,46,20)]:
-        block(x,y,w,1,'#182c45')
-    for start,color,edge in [(53,'#192d45','#294766'),(60,'#121e2e','#23415b')]:
+        block(x,y,w,1,'#003428')
+    for start,color,edge in [(53,'#003529','#03523d'),(60,'#01241c','#0f4a35')]:
         for x in range(4,132):
             h = round(start+3*math.sin(x*.21)+2*math.sin(x*.42)+rng.random()*2-abs(62-x)*.06)
             for y in range(h,68):
@@ -191,7 +191,7 @@ def bonsai(weekly):
                     dot(x,y,edge if y==h else color)
 
     # Branch widths taper along their control points.
-    dark, bark, light, glint = '#070f18','#426481','#79aed3','#c2e6ff'
+    dark, bark, light, glint = '#02120c','#346d54','#73b990','#c0edd0'
     limbs = [
         [(58,64,12),(65,59,10),(68,55,9),(67,51,8),(55,46,7),(51,41,7),
          (54,37,6),(70,32,5),(73,28,4),(72,25,3),(64,20,2),(65,13,1)],
@@ -217,27 +217,27 @@ def bonsai(weekly):
     stroke([(60,63,3),(69,56,2),(69,52,1)],dark)
     stroke([(66,60,2),(71,55,1),(70,51,1)],light)
     # Stone slab, moss, and a footed blue ceramic pot.
-    for x,y,w,col in [(12,76,111,'#354f6f'),(30,77,64,'#20354c'),(36,78,74,'#152438'),
+    for x,y,w,col in [(12,76,111,'#115a49'),(30,77,64,'#083d2f'),(36,78,74,'#002b22'),
                        (26,75,26,light),(75,75,32,bark),(33,79,25,bark)]:
         block(x,y,w,1,col)
     for x in range(36,89):
         h = rng.randint(0,2)+max(0,round(3-abs(x-58)/5))
         block(x,67-h,1,h,dark)
         if rng.random()<.6:
-            dot(x,67-h,rng.choice([light,glint,'#537aa5']))
+            dot(x,67-h,rng.choice([light,glint,'#2d896e']))
     for x in (42,75):
-        block(x,72,8,3,'#2c6494')
+        block(x,72,8,3,'#007252')
         block(x,74,6,1,light)
     for y in range(67,74):
         r = 25-(y-67)
-        block(62-r,y,r*2,1,'#23476f')
-        block(62-r,y,r,1,'#267aba')
-        block(62-r+2,y,3,1,'#62c5fb')
-    block(34,66,56,3,'#203950')
+        block(62-r,y,r*2,1,'#005240')
+        block(62-r,y,r,1,'#008a62')
+        block(62-r+2,y,3,1,'#66d38c')
+    block(34,66,56,3,'#0e412f')
     block(34,66,56,1,glint)
-    block(34,67,52,1,'#3da5e7')
-    block(41,71,42,1,'#62c5fb')
-    block(45,72,34,1,'#123659')
+    block(34,67,52,1,'#00b976')
+    block(41,71,42,1,'#66d38c')
+    block(45,72,34,1,'#003f2e')
 
     # Positions, span and height of the eight pads of foliage.
     pads = [(25,39,15,5,7),(98,39,16,5,7),(68,39,10,4,5),(34,27,17,5,8),
@@ -258,12 +258,12 @@ def bonsai(weekly):
                 bottom = y0+1+rng.randint(-1,1)
                 for y in range(top,bottom+1):
                     f = (y-top)/max(1,bottom-top)+rng.uniform(-.28,.27)-level*.28
-                    palette = ['#b9e9ff','#7ad1ff','#4eaff3','#2389cc','#155791','#12365c']
-                    c = palette[max(0,min(5,round(1.5+f*4)))] if volume else '#243958'
+                    palette = ['#c4eec5','#83dd9b','#0cc483','#009a68','#00644b','#003f30']
+                    c = palette[max(0,min(5,round(1.5+f*4)))] if volume else '#004337'
                     if rng.random()>.08:
                         dot(x,y,c,index)
                 if rng.random()<.32:
-                    dot(x,top-2,rng.choice([ACCENT,'#348ed8','#aedfff']),index)
+                    dot(x,top-2,rng.choice([ACCENT,'#00a175','#ade8c1']),index)
             index += 1
 
     items = ['<g transform="translate(596 0) scale(3)" shape-rendering="crispEdges">']
@@ -285,7 +285,7 @@ def bonsai(weekly):
         if layer>=0:
             items.append('</g>')
     for i,(x,y) in enumerate([(20,46),(36,30),(5,44),(91,47),(105,45),(112,29),(79,47),(44,52)]):
-        items.append(rect(x,y,1.7,1,ACCENT if i%3 else '#a6e4ff',extra=f' class="petal" style="animation-delay:-{i*.69:.2f}s"'))
+        items.append(rect(x,y,1.7,1,ACCENT if i%3 else '#b6e9b6',extra=f' class="petal" style="animation-delay:-{i*.69:.2f}s"'))
     return '\n'.join(items+['</g>'])
 
 
@@ -301,7 +301,7 @@ def overview(days):
     step = 538 / len(weekly)
     for i, n in enumerate(weekly):
         h = max(3,round(n / max(1,max(weekly))*52))
-        body.append(rect(37+i*step,218-h,step*.71,h,'#21405d' if not n else ('#b5e7ff' if h>33 else ACCENT),1))
+        body.append(rect(37+i*step,218-h,step*.71,h,'#004a35' if not n else ('#bfecc2' if h>33 else ACCENT),1))
     body.append(bonsai(weekly))
     style = """
     @media (max-width:580px) {
@@ -356,15 +356,15 @@ def matrix(days, langs):
     weeks = weeks_for(days)
     step = 907 / len(weeks)
     left = 60
-    levels = ['#162736','#235479','#3178b2','#4b9ad4','#6bb1df']
-    washes = ['#182938','#276395','#439edb','#7acbff','#caf5ff']
+    levels = ['#0d2c20','#005f40','#008861','#1fac76','#63be8a']
+    washes = ['#102e22','#007150','#13b174','#73da9e','#dff5ce']
     body = [symbols(), '<defs><radialGradient id="aura">'
-            '<stop stop-color="#59c6ff" stop-opacity=".45"/>'
-            '<stop offset="1" stop-color="#309fea" stop-opacity="0"/>'
+            '<stop stop-color="#5fd588" stop-opacity=".45"/>'
+            '<stop offset="1" stop-color="#00b379" stop-opacity="0"/>'
             '</radialGradient></defs>']
     last_month = -200
     for j,s in enumerate(['S','M','T','W','T','F','S']):
-        body.append(label(27,65+j*26,16,s,'#8da9c2',500,True))
+        body.append(label(27,65+j*26,16,s,'#84b19b',500,True))
     for col,week in enumerate(weeks):
         x = left + step*(col+.5)
         if ((col==0 and week[0][0].day<=10) or any(d.day==1 for d,_,_ in week)) and x>last_month+48 and x<941:
@@ -400,8 +400,8 @@ def matrix(days, langs):
     if len(pairs)>3 or any(len(k)>12 for k,n in pairs):
         keep=[(k,n) for k,n in pairs if len(k)<=12][:2]
         pairs=keep+[('Other',sum(langs.values())-sum(n for k,n in keep))]
-    body += [rect(34,286,932,1,'#273747'), label(34,327,22,'Primary languages',PAPER,600)]
-    keys=['#389cde','#7edaff','#d2e9fd']
+    body += [rect(34,286,932,1,'#1e3c31'), label(34,327,22,'Primary languages',PAPER,600)]
+    keys=['#00af73','#9ae199','#cdefdd']
     x=966
     for (k,n),c in reversed(list(zip(pairs,keys))):
         name=f'{k} ×{n}'
@@ -425,12 +425,12 @@ def matrix(days, langs):
       @media (prefers-reduced-motion:no-preference) {
         .drop {animation-name:rain;animation-iteration-count:infinite;animation-timing-function:linear}
         @keyframes rain {
-          0%,4.8% {fill:#f4fdff;opacity:1}
-          7.5% {fill:#8be2ff;opacity:1}
-          14% {fill:#4cbafd;opacity:.92}
-          22% {fill:#3288cb;opacity:.55}
-          31%,99% {fill:#2868a7;opacity:0}
-          100% {fill:#f4fdff;opacity:1}
+          0%,4.8% {fill:#f8fdf5;opacity:1}
+          7.5% {fill:#ade69f;opacity:1}
+          14% {fill:#2fce84;opacity:.92}
+          22% {fill:#009a6d;opacity:.55}
+          31%,99% {fill:#00785c;opacity:0}
+          100% {fill:#f8fdf5;opacity:1}
         }
       }
     """

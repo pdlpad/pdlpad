@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
 <title>Data</title>
-<rect width="64" height="64" rx="11" fill="#0c141e"/>
-<g><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><g stroke="#e5f2ff"><ellipse cx="31" cy="16" rx="18" ry="6"/><path d="M13 16v30c0 4 9 6 16 6m20-36v8M13 26c0 4 10 7 20 6m-20 4c0 3 9 6 16 6"/></g><path fill="#61bdfa" d="M34 42h5v10h-5zm8-6h5v16h-5zm8-6h5v22h-5z"/></g></g>
+<rect width="64" height="64" rx="11" fill="#051812"/>
+<g><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><g stroke="#e0f6ec"><ellipse cx="31" cy="16" rx="18" ry="6"/><path d="M13 16v30c0 4 9 6 16 6m20-36v8M13 26c0 4 10 7 20 6m-20 4c0 3 9 6 16 6"/></g><path fill="#4ccf8e" d="M34 42h5v10h-5zm8-6h5v16h-5zm8-6h5v22h-5z"/></g></g>
 </svg>

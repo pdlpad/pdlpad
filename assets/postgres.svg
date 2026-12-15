@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
 <title>PostgreSQL</title>
-<rect width="96" height="96" rx="11" fill="#0c141e"/>
-<g transform="translate(16 1) scale(1)"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><g stroke="#e5f2ff" stroke-width="2.3"><path d="M32 13C5 1 6 21 13 38c2 6 4 7 10-1m10-24c23-8 29 2 18 22l-2 4c13-2 5 6-6 5M22 32C16 14 36 2 47 24c-6 0-9 0-7 12l1 5c0 15-3 17-8 16-5-2-3-9-4-15l-2-7Z"/><path d="M25 35c-1 9-10 6-6 9 6 4 11-3 11-3m10-8 6 6M24 24l2 1"/></g><path stroke="#61bdfa" stroke-width="2.6" d="M32 37c3 0-2 13 3 13"/></g></g>
-<text x="48" y="80" fill="#e5f2ff" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle">PostgreSQL</text></svg>
+<rect width="96" height="96" rx="11" fill="#051812"/>
+<g transform="translate(16 1) scale(1)"><g stroke-linecap="round" stroke-linejoin="round" stroke-width="2.7" fill="none"><g stroke="#e0f6ec" stroke-width="2.3"><path d="M32 13C5 1 6 21 13 38c2 6 4 7 10-1m10-24c23-8 29 2 18 22l-2 4c13-2 5 6-6 5M22 32C16 14 36 2 47 24c-6 0-9 0-7 12l1 5c0 15-3 17-8 16-5-2-3-9-4-15l-2-7Z"/><path d="M25 35c-1 9-10 6-6 9 6 4 11-3 11-3m10-8 6 6M24 24l2 1"/></g><path stroke="#4ccf8e" stroke-width="2.6" d="M32 37c3 0-2 13 3 13"/></g></g>
+<text x="48" y="80" fill="#e0f6ec" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="15" text-anchor="middle">PostgreSQL</text></svg>
