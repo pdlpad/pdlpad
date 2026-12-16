@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 252" width="1000" height="252" role="img" aria-labelledby="title desc">
-<title id="title">11,844 contributions, 298 active days, 63 days in the longest streak</title><desc id="desc">14 DEC 2025 — 15 DEC 2026. Each bar shows a week. The maple grows one cluster of leaves per week.</desc>
+<title id="title">11,915 contributions, 299 active days, 63 days in the longest streak</title><desc id="desc">14 DEC 2025 — 16 DEC 2026. Each bar shows a week. The maple grows one cluster of leaves per week.</desc>
 <style>
     @media (max-width:580px) {
       text[font-size="19"] {font-size:25px}
@@ -16,10 +16,10 @@
     }</style>
 <rect x="0" y="0" width="1000" height="252" rx="13" fill="#051812"/>
 <rect x="36" y="32" width="9" height="9" rx="1" fill="#4ccf8e"/>
-<text x="58" y="44" fill="#a2c8b6" font-size="19" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-weight="600" letter-spacing="1.3">14 DEC 2025 — 15 DEC 2026</text>
-<text x="35" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">11,844</text>
+<text x="58" y="44" fill="#a2c8b6" font-size="19" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-weight="600" letter-spacing="1.3">14 DEC 2025 — 16 DEC 2026</text>
+<text x="35" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">11,915</text>
 <text x="36" y="145" fill="#a2c8b6" font-size="22" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0">Contributions</text>
-<text x="260" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">298</text>
+<text x="260" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">299</text>
 <text x="261" y="145" fill="#a2c8b6" font-size="22" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0">Active days</text>
 <text x="441" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">63</text>
 <text x="442" y="145" fill="#a2c8b6" font-size="22" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0">Best streak</text>
@@ -76,7 +76,7 @@
 <rect x="534.396" y="211" width="7.20717" height="7" rx="1" fill="#4ccf8e"/>
 <rect x="544.547" y="208" width="7.20717" height="10" rx="1" fill="#4ccf8e"/>
 <rect x="554.698" y="173" width="7.20717" height="45" rx="1" fill="#bfecc2"/>
-<rect x="564.849" y="209" width="7.20717" height="9" rx="1" fill="#4ccf8e"/>
+<rect x="564.849" y="205" width="7.20717" height="13" rx="1" fill="#4ccf8e"/>
 <g transform="translate(596 0) scale(3)" shape-rendering="crispEdges">
 <path fill="#47845d" d="M65 4h1v1H65zM83 7h1v1H83zM23 11h1v1H23zM22 13h1v1H22zM25 14h1v1H25zM103 16h1v1H103zM58 20h1v1H58zM126 31h1v1H126zM113 35h1v1H113zM117 42h1v1H117zM129 48h1v1H129zM102 51h1v1H102zM122 52h1v1H122z"/>
 <path fill="#235748" d="M117 6h1v1H117zM48 8h1v1H48zM109 10h1v1H109zM49 16h1v1H49zM124 19h1v1H124zM29 23h1v1H29zM18 24h1v1H18zM44 25h1v1H44zM39 38h1v1H39zM7 40h1v1H7zM6 44h1v1H6zM30 48h1v1H30zM17 54h1v1H17z"/>
@@ -632,15 +632,15 @@
 <path fill="#003f30" d="M73 13h1v1H73zM64 14h1v1H64zM69 14h2v1H69zM74 14h1v1H74zM65 15h2v1H65zM68 15h1v1H68zM76 15h1v1H76zM67 16h2v1H67zM75 16h2v1H75z"/>
 </g>
 <g class="leaf" style="animation-delay:-1.452s">
-<path fill="#4ccf8e" d="M74 6h1v1H74z"/>
-<path fill="#ade8c1" d="M77 6h1v1H77z"/>
-<path fill="#83dd9b" d="M74 8h2v1H74zM77 8h1v1H77zM76 9h1v1H76zM73 10h1v1H73zM75 10h1v1H75zM72 11h1v1H72zM78 11h1v1H78zM72 12h1v1H72zM71 15h1v1H71z"/>
-<path fill="#00a175" d="M72 9h1v1H72zM80 9h1v1H80z"/>
-<path fill="#0cc483" d="M74 9h1v1H74zM77 9h1v1H77zM74 10h1v1H74zM76 10h1v1H76zM78 10h2v1H78zM77 11h1v1H77zM73 12h1v1H73zM79 12h1v1H79z"/>
-<path fill="#c4eec5" d="M79 9h1v1H79zM80 11h1v1H80zM81 15h1v1H81z"/>
-<path fill="#009a68" d="M77 10h1v1H77zM75 11h2v1H75zM79 11h1v1H79zM77 12h1v1H77zM72 13h2v1H72zM78 13h1v1H78zM75 14h1v1H75zM78 14h1v1H78z"/>
-<path fill="#00644b" d="M74 11h1v1H74zM78 12h1v1H78zM74 13h1v1H74zM76 13h2v1H76zM79 13h1v1H79zM79 14h2v1H79zM75 15h1v1H75zM77 15h1v1H77zM81 16h1v1H81z"/>
-<path fill="#003f30" d="M74 12h1v1H74zM75 13h1v1H75zM80 13h1v1H80zM73 14h2v1H73zM76 14h1v1H76zM72 15h2v1H72zM76 15h1v1H76zM78 15h2v1H78zM71 16h1v1H71zM75 16h1v1H75zM79 16h1v1H79z"/>
+<path fill="#4ccf8e" d="M74 5h1v1H74zM73 6h1v1H73zM79 6h1v1H79z"/>
+<path fill="#ade8c1" d="M75 6h1v1H75zM77 7h1v1H77zM80 8h1v1H80z"/>
+<path fill="#00a175" d="M78 6h1v1H78zM71 9h1v1H71zM81 10h1v1H81z"/>
+<path fill="#83dd9b" d="M74 7h1v1H74zM73 8h1v1H73zM74 9h3v1H74zM79 9h1v1H79zM72 10h1v1H72zM75 10h1v1H75zM77 10h1v1H77zM79 10h2v1H79zM71 11h1v1H71zM80 11h1v1H80zM71 12h1v1H71zM70 15h1v1H70z"/>
+<path fill="#0cc483" d="M75 8h1v1H75zM73 9h1v1H73zM77 9h2v1H77zM73 10h1v1H73zM78 10h1v1H78zM72 12h1v1H72zM80 13h1v1H80zM82 13h1v1H82z"/>
+<path fill="#c4eec5" d="M78 8h1v1H78z"/>
+<path fill="#009a68" d="M74 10h1v1H74zM76 10h1v1H76zM73 11h1v1H73zM75 11h5v1H75zM76 12h3v1H76zM80 12h1v1H80zM71 13h2v1H71zM74 13h1v1H74zM77 13h2v1H77zM81 13h1v1H81zM78 14h1v1H78zM80 14h2v1H80z"/>
+<path fill="#00644b" d="M73 12h3v1H73zM79 12h1v1H79zM73 13h1v1H73zM75 13h2v1H75zM79 13h1v1H79zM72 14h1v1H72zM74 14h1v1H74zM82 14h1v1H82zM78 15h1v1H78zM81 15h1v1H81z"/>
+<path fill="#003f30" d="M73 14h1v1H73zM75 14h3v1H75zM79 14h1v1H79zM71 15h2v1H71zM74 15h1v1H74zM76 15h1v1H76zM80 15h1v1H80zM82 15h1v1H82zM70 16h1v1H70zM74 16h1v1H74zM78 16h1v1H78zM80 16h2v1H80z"/>
 </g>
 <rect x="20" y="46" width="1.7" height="1" rx="0" fill="#b6e9b6" class="petal" style="animation-delay:-0.00s"/>
 <rect x="36" y="30" width="1.7" height="1" rx="0" fill="#4ccf8e" class="petal" style="animation-delay:-0.69s"/>
