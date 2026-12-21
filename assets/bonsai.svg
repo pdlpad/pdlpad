@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 252" width="1000" height="252" role="img" aria-labelledby="title desc">
-<title id="title">11,932 contributions, 296 active days, 58 days in the longest streak</title><desc id="desc">21 DEC 2025 — 20 DEC 2026. Each bar shows a week. The maple grows one cluster of leaves per week.</desc>
+<title id="title">11,939 contributions, 296 active days, 58 days in the longest streak</title><desc id="desc">21 DEC 2025 — 21 DEC 2026. Each bar shows a week. The maple grows one cluster of leaves per week.</desc>
 <style>
     @media (max-width:580px) {
       text[font-size="19"] {font-size:25px}
@@ -16,8 +16,8 @@
     }</style>
 <rect x="0" y="0" width="1000" height="252" rx="13" fill="#051812"/>
 <rect x="36" y="32" width="9" height="9" rx="1" fill="#4ccf8e"/>
-<text x="58" y="44" fill="#a2c8b6" font-size="19" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-weight="600" letter-spacing="1.3">21 DEC 2025 — 20 DEC 2026</text>
-<text x="35" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">11,932</text>
+<text x="58" y="44" fill="#a2c8b6" font-size="19" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-weight="600" letter-spacing="1.3">21 DEC 2025 — 21 DEC 2026</text>
+<text x="35" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">11,939</text>
 <text x="36" y="145" fill="#a2c8b6" font-size="22" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0">Contributions</text>
 <text x="260" y="114" fill="#e0f6ec" font-size="57" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="-2">296</text>
 <text x="261" y="145" fill="#a2c8b6" font-size="22" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0">Active days</text>
@@ -626,8 +626,8 @@
 <g class="leaf" style="animation-delay:-1.452s">
 <path fill="#00a175" d="M73 9h1v1H73z"/>
 <path fill="#0cc483" d="M75 10h1v1H75zM73 11h1v1H73zM75 11h1v1H75z"/>
-<path fill="#c4eec5" d="M76 11h1v1H76z"/>
-<path fill="#83dd9b" d="M78 11h2v1H78zM73 12h2v1H73zM76 12h1v1H76zM80 13h1v1H80zM72 14h1v1H72z"/>
+<path fill="#c4eec5" d="M76 11h1v1H76zM72 14h1v1H72z"/>
+<path fill="#83dd9b" d="M78 11h2v1H78zM73 12h2v1H73zM76 12h1v1H76zM80 13h1v1H80z"/>
 <path fill="#4ccf8e" d="M80 11h1v1H80zM72 12h1v1H72z"/>
 <path fill="#009a68" d="M77 12h1v1H77zM79 12h1v1H79zM73 13h3v1H73zM77 13h2v1H77zM74 14h1v1H74zM80 14h1v1H80z"/>
 <path fill="#00644b" d="M76 13h1v1H76zM77 14h2v1H77zM73 15h1v1H73zM77 15h2v1H77z"/>
