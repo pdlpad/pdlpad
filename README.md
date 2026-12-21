@@ -2,7 +2,7 @@
   <img width="100%" src="./assets/tashkent.png" alt="Alitus Black (@pdlpad) · Tashkent, Uzbekistan">
 </p>
 
-**Salom!** I’m Alitus. I map Uzbekistan’s neighborhoods and build games in Rust. Lately I’ve been testing how many AI agents I can run on a single GPU.
+**Salom!** I’m Alitus.
 
 <p align="center">
   <a href="https://gitshine.com/stats/pdlpad" title="Each bar and each cluster of leaves represents one week of activity"><img width="100%" src="./assets/bonsai.svg" alt="My GitHub contributions, active days and best streak. The maple grows a cluster of leaves for every week."></a>
